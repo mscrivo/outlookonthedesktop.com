@@ -1,0 +1,123 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { site } from '@/data/site';
+---
+
+<BaseLayout
+  title="Privacy Policy"
+  description="What Outlook on the Desktop does with your Outlook data, what it stores on your PC, and what it sends over the network."
+>
+  <section class="page-header">
+    <p class="eyebrow">Legal</p>
+    <h1>Privacy Policy</h1>
+    <p class="lead">Last updated: December 14, 2026</p>
+  </section>
+
+  <section class="section release-notes">
+    <h2>Summary</h2>
+    <p>
+      Outlook on the Desktop (OotD) runs entirely on your PC. It has no accounts, no telemetry, no
+      analytics, no crash reporting and no ads. Your Outlook data is never sent to the author or to
+      anyone else. The only thing OotD sends over the network is a periodic update check.
+    </p>
+
+    <h2>Your Outlook data</h2>
+    <p>
+      OotD shows your Outlook calendar, email, tasks, contacts or notes on your desktop by hosting
+      classic Outlook's own folder view. It opens the folders you choose through the Outlook
+      installed on your PC. OotD does not copy, store, index or send the contents of your Outlook
+      items: what you see is read from Outlook and displayed by Outlook. Changes you make in an OotD
+      window are saved by Outlook in the same way as changes made in Outlook itself. How Outlook
+      syncs with your mail server is covered by your email provider's and Microsoft's privacy
+      policies.
+    </p>
+
+    <h2>Settings stored on your PC</h2>
+    <p>
+      OotD saves its settings in the Windows registry for your user account, under
+      <code>HKEY_CURRENT_USER\Software\SMR Computer Services\Outlook on the Desktop</code>. For each
+      OotD window this includes:
+    </p>
+    <ul>
+      <li>The window's name, position, size and transparency.</li>
+      <li>
+        The name of the Outlook folder it shows, and Outlook's identifiers for that folder and its
+        mail store (EntryID and StoreID), so OotD can reopen the same folder next time.
+      </li>
+      <li>The selected Outlook view and its layout.</li>
+      <li>The virtual desktop the window is on, and whether editing is disabled.</li>
+    </ul>
+    <p>
+      It also saves whether OotD starts with Windows, whether window positions are locked, and
+      whether this is the first run. The update checker saves whether update checks are on, when the
+      last check ran, and any version you chose to skip, under the <code>AutoUpdate</code> subkey.
+      If you turn on <em>Start With Windows</em>, OotD creates a Windows Task Scheduler task named
+      “Outlook on the Desktop” to start itself when you sign in.
+    </p>
+    <p>
+      None of these settings contain the contents of your Outlook items, and none are sent anywhere.
+      <em>Restore Defaults</em> in the tray menu deletes these settings, and uninstalling OotD
+      deletes the registry key and the scheduled task.
+    </p>
+
+    <h2>Log files</h2>
+    <p>
+      OotD writes diagnostic logs to the <code>logs</code> folder in its install folder (by default
+      <code>C:\Program Files (x86)\Outlook on the Desktop\logs</code>), one file per day. Logs
+      record what OotD is doing, how long startup steps take, and any errors, and can include
+      Outlook folder names and paths, error messages and technical details such as stack traces.
+      They do not include the contents of your Outlook items.
+    </p>
+    <p>
+      Logs stay on your PC and are never uploaded. OotD starts a new log file when one reaches about
+      1 MB and keeps only the most recent few files, deleting older ones automatically. You can
+      delete the <code>logs</code> folder at any time, and uninstalling OotD removes it. If you
+      report a problem, you may choose to share a log file. Please look through it first and remove
+      anything you don't want to share.
+    </p>
+
+    <h2>Update checks</h2>
+    <p>
+      To tell you about new versions, OotD downloads
+      <code>https://outlookonthedesktop.com/ootdAppcast.xml</code> when it starts (after the first
+      run), at most once every 20 days after that, and whenever you choose
+      <em>Check for updates</em>. This is a plain download of a public file. OotD does not attach
+      any identifier, system information or usage data to it. As with any web request, the server
+      receives your IP address and the time of the request in its standard access logs, which are
+      used only to keep the site running and are not shared or sold.
+    </p>
+    <p>
+      If you choose to install an update, OotD downloads the installer from GitHub Releases (
+      <code>github.com</code>), where{' '}
+      <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">
+        GitHub's privacy statement
+      </a>{' '}
+      applies. To turn off automatic update checks, set the <code>CheckForUpdate</code> value under
+      the <code>AutoUpdate</code> subkey above to <code>False</code>. If you installed OotD with
+      winget, you can update it with winget instead.
+    </p>
+
+    <h2>The installer</h2>
+    <p>
+      If the required .NET Desktop Runtime is not installed, the OotD installer downloads it from
+      Microsoft (<code>builds.dotnet.microsoft.com</code>), where Microsoft's privacy statement
+      applies. The installer sends nothing else.
+    </p>
+
+    <h2>This website</h2>
+    <p>
+      This policy covers the OotD app. This website (outlookonthedesktop.com) shows ads through
+      Google AdSense, which may use cookies. See
+      <a href="https://policies.google.com/technologies/ads">how Google uses data in ads</a>. The
+      app itself shows no ads.
+    </p>
+
+    <h2>Changes and contact</h2>
+    <p>
+      If OotD's data handling changes, this page will be updated and the date at the top will
+      change. OotD is open source, so you can check everything above in the
+      <a href={site.sourceUrl}>source code</a>. Questions can be asked by opening an
+      <a href={`${site.sourceUrl}/issues`}>issue on GitHub</a>.
+    </p>
+  </section>
+</BaseLayout>
