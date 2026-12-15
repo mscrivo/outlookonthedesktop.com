@@ -34,7 +34,7 @@ import { site } from '@/data/site';
 
     <h2>Settings stored on your PC</h2>
     <p>
-      OotD saves its settings in the Windows registry for your user account, under
+      OotD saves its settings in the Windows registry for your user account, under{' '}
       <code>HKEY_CURRENT_USER\Software\SMR Computer Services\Outlook on the Desktop</code>. For each
       OotD window this includes:
     </p>
@@ -55,14 +55,14 @@ import { site } from '@/data/site';
       “Outlook on the Desktop” to start itself when you sign in.
     </p>
     <p>
-      None of these settings contain the contents of your Outlook items, and none are sent anywhere.
+      None of these settings contain the contents of your Outlook items, and none are sent anywhere.{' '}
       <em>Restore Defaults</em> in the tray menu deletes these settings, and uninstalling OotD
       deletes the registry key and the scheduled task.
     </p>
 
     <h2>Log files</h2>
     <p>
-      OotD writes diagnostic logs to the <code>logs</code> folder in its install folder (by default
+      OotD writes diagnostic logs to the <code>logs</code> folder in its install folder (by default{' '}
       <code>C:\Program Files (x86)\Outlook on the Desktop\logs</code>), one file per day. Logs
       record what OotD is doing, how long startup steps take, and any errors, and can include
       Outlook folder names and paths, error messages and technical details such as stack traces.
@@ -78,9 +78,9 @@ import { site } from '@/data/site';
 
     <h2>Update checks</h2>
     <p>
-      To tell you about new versions, OotD downloads
+      To tell you about new versions, OotD downloads{' '}
       <code>https://outlookonthedesktop.com/ootdAppcast.xml</code> when it starts (after the first
-      run), at most once every 20 days after that, and whenever you choose
+      run), at most once every 20 days after that, and whenever you choose{' '}
       <em>Check for updates</em>. This is a plain download of a public file. OotD does not attach
       any identifier, system information or usage data to it. As with any web request, the server
       receives your IP address and the time of the request in its standard access logs, which are
@@ -107,7 +107,7 @@ import { site } from '@/data/site';
     <h2>This website</h2>
     <p>
       This policy covers the OotD app. This website (outlookonthedesktop.com) shows ads through
-      Google AdSense, which may use cookies. See
+      Google AdSense, which may use cookies. See{' '}
       <a href="https://policies.google.com/technologies/ads">how Google uses data in ads</a>. The
       app itself shows no ads.
     </p>
@@ -115,8 +115,8 @@ import { site } from '@/data/site';
     <h2>Changes and contact</h2>
     <p>
       If OotD's data handling changes, this page will be updated and the date at the top will
-      change. OotD is open source, so you can check everything above in the
-      <a href={site.sourceUrl}>source code</a>. Questions can be asked by opening an
+      change. OotD is open source, so you can check everything above in the{' '}
+      <a href={site.sourceUrl}>source code</a>. Questions can be asked by opening an{' '}
       <a href={`${site.sourceUrl}/issues`}>issue on GitHub</a>.
     </p>
   </section>

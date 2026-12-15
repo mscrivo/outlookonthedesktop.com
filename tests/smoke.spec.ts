@@ -70,6 +70,8 @@ test.describe('page smoke tests', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Privacy Policy');
     await expect(page.getByRole('heading', { level: 2, name: 'Update checks' })).toBeVisible();
     await expect(page.locator('footer a[href="/privacy"]')).toBeVisible();
+    // Astro drops line breaks before inline tags, which glues words together.
+    expect(await page.locator('main').innerHTML()).not.toMatch(/[\w.,]<(code|em|a)\b/);
   });
 
   test('legacy release notes page renders the history', async ({ page }) => {

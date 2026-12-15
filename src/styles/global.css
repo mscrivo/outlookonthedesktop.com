@@ -733,13 +733,22 @@ p {
   vertical-align: middle;
 }
 
+.release-notes h2:not(:first-child) {
+  margin-top: 36px;
+}
+
+/* Long registry and file paths must wrap on narrow screens. */
+.release-notes code {
+  overflow-wrap: anywhere;
+}
+
 .release-notes h3 {
   font-size: 1.05rem;
   margin-top: 18px;
 }
 
 /* "New:", "Fixes:" etc. are plain paragraphs that introduce a list. */
-.release-notes p:has(+ ul) {
+.release-list p:has(+ ul) {
   margin: 18px 0 6px;
   color: var(--accent-dark);
   font-size: 0.8rem;
