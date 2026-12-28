@@ -1,5 +1,20 @@
 # OotD Release Notes
 
+## 5.8.1
+
+### Important
+
+- OotD only works with Outlook Classic, not the "new" Outlook that Microsoft is pushing on everyone. If you have the "new" Outlook, you will need to switch back to the classic version to use OotD.
+
+Changes:
+
+- Updated to the latest .NET runtime (11.0.1), which includes security fixes
+
+Fixes:
+
+- Calendars showing a custom Outlook view now keep the view's filter and column layout across restarts instead of reverting to the built-in month view
+- Instances saved on a monitor that's no longer connected no longer open stacked on top of each other, and they return to their saved positions when OotD starts with the monitor connected again
+
 ## 5.8.0
 
 ### Important

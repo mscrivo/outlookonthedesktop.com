@@ -8,13 +8,13 @@
         <description>Most recent changes with links to updates.</description>
         <language>en</language>
         <item>
-            <title>Version 5.8.0</title>
+            <title>Version 5.8.1</title>
             <sparkle:releaseNotesLink>
                 https://outlookonthedesktop.com/ootdReleaseNotes.md
             </sparkle:releaseNotesLink>
-            <pubDate>Thu, 12 Nov 2026 20:44:27 +0000</pubDate>
-            <enclosure url="https://github.com/mscrivo/OotD/releases/download/5.8.0/ootd-5.8.0.exe"
-                       sparkle:version="5.8.0" length="4222472" type="application/octet-stream" />
+            <pubDate>Mon, 28 Dec 2026 17:05:08 +0000</pubDate>
+            <enclosure url="https://github.com/mscrivo/OotD/releases/download/5.8.1/ootd-5.8.1.exe"
+                       sparkle:version="5.8.1" length="4223976" type="application/octet-stream" />
         </item>
     </channel>
 </rss>
